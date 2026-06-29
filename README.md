@@ -1,3 +1,4 @@
 # codingnoob
-this is my first github repository
-author - Anupam Singh
+This is my first Github Repository.
+<br>
+Author - Anupam Singh
