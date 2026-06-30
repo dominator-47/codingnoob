@@ -1,4 +1,4 @@
 # codingnoob
 This is my first Github Repository.
 <br>
-Author - Anupam Singh
+Author - Anupam Singh(coding)
